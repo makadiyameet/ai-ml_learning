@@ -148,3 +148,35 @@ while count <= 5:
 # Hash Map (O(n))
 
 # Explain the logic yourself before coding.
+
+
+# Problem 2: Valid Anagram
+# Problem
+
+# Given two strings:
+
+# listen
+# silent
+
+# Output:
+
+# True
+
+# Given:
+
+# hello
+# world
+
+# Output:
+
+# False
+# Beginner Logic
+
+# Two words are anagrams if they contain the same characters with the same frequency, just in a different order.
+
+# One simple approach:
+
+# Convert both strings to lowercase.
+# Sort the characters in each string.
+# Compare the sorted results.
+# If they match, the strings are anagrams.
